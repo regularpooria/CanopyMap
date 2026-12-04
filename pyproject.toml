@@ -17,6 +17,7 @@ dependencies = [
     "streamlit>=1.53",
     "streamlit-drawable-canvas>=0.13",
     "ultralytics>=8.4.0",
+    "defisheye==1.4.1",
 ]
 
 [dependency-groups]
